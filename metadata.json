@@ -1,0 +1,5 @@
+{
+  "name": "GymTracker",
+  "description": "A mobile-first application to track gym exercises, sets, reps, and weights, with support for YouTube Shorts video links.",
+  "requestFramePermissions": []
+}

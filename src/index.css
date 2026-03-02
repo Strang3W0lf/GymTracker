@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent-400: var(--accent-400);
+  --color-accent-500: var(--accent-500);
+  --color-bg-base: var(--bg-base);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-surface-dark: var(--bg-surface-dark);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-border-base: var(--border-base);
+}
+
+:root {
+  --accent-400: #34d399;
+  --accent-500: #10b981;
+  --bg-base: #000000;
+  --bg-surface: #18181b;
+  --bg-surface-dark: #09090b;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --border-base: #27272a;
+}
+
+html.light-theme {
+  --bg-base: #f4f4f5;
+  --bg-surface: #ffffff;
+  --bg-surface-dark: #e4e4e7;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-tertiary: #71717a;
+  --border-base: #d4d4d8;
+}
+
+.theme-emerald {
+  --accent-400: #34d399;
+  --accent-500: #10b981;
+}
+
+.theme-blue {
+  --accent-400: #60a5fa;
+  --accent-500: #3b82f6;
+}
+
+.theme-purple {
+  --accent-400: #c084fc;
+  --accent-500: #a855f7;
+}
+
+.theme-rose {
+  --accent-400: #fb7185;
+  --accent-500: #f43f5e;
+}
+
+.theme-orange {
+  --accent-400: #fb923c;
+  --accent-500: #f97316;
+}
+
+html.text-size-small {
+  font-size: 14px;
+}
+
+html.text-size-medium {
+  font-size: 16px;
+}
+
+html.text-size-large {
+  font-size: 18px;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
